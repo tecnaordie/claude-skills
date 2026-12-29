@@ -4,7 +4,9 @@ A Claude Code skill and a small engine for editing AMVs to a full song. The edit
 
 ## Showcase
 
-[![Latest edit: Montagem Elder x Jane Doe](https://i.ytimg.com/vi/swxoGfHrYZ8/maxresdefault.jpg)](https://www.youtube.com/watch?v=swxoGfHrYZ8)
+| Montagem Elder x Jane Doe | Tralala x Nilou | Funk Mandala x Kafka |
+|---|---|---|
+| [![Montagem Elder x Jane Doe](https://i.ytimg.com/vi/swxoGfHrYZ8/maxresdefault.jpg)](https://www.youtube.com/watch?v=swxoGfHrYZ8) | [![Tralala x Nilou](https://i.ytimg.com/vi/x8z0mAEnhcY/maxresdefault.jpg)](https://www.youtube.com/watch?v=x8z0mAEnhcY) | [![Funk Mandala x Kafka](https://i.ytimg.com/vi/qy4It71yS5w/maxresdefault.jpg)](https://www.youtube.com/watch?v=qy4It71yS5w) |
 
 Click to watch. More edits: [@raravislowed](https://www.youtube.com/@raravislowed)
 
